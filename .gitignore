@@ -1,0 +1,13 @@
+*.txt
+*.zip
+*.rds
+*.xlsx
+data/
+temp/
+output/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+Thumbs.db
