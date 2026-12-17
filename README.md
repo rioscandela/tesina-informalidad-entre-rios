@@ -1,6 +1,7 @@
-# tesina-informalidad-entre-rios
+# Tesina: Trabajadores en condiciones de informalidad en Entre Ríos
 
-Pipeline para el procesamiento de microdatos de la EPH Total Urbano 2024-2025, según Metodología INDEC Nº 43
+Pipeline para el procesamiento de microdatos de la EPH Total Urbano 2024-2025, según Metodología INDEC Nº 43.
+Datos de Informalidad y Economía Popular.
 
 ## Estructura de scripts (`scripts/`)
 - `00_librerias_y_periodo.R`: cargar librerías, parámetros por período y rutas de archivos.
